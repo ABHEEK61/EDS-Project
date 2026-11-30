@@ -1,5 +1,13 @@
 # What Factors Influence Movie Ratings and Popularity?
 
+## Demo video
+
+[![Watch our project demo video on YouTube](https://img.youtube.com/vi/pNjsFcHnIUE/maxresdefault.jpg)](https://www.youtube.com/watch?v=pNjsFcHnIUE)
+
+**[Watch the demo video on YouTube](https://www.youtube.com/watch?v=pNjsFcHnIUE)**: the problem statement, dataset, methodology, a walkthrough of the notebook, results and key findings.
+
+---
+
 **Essentials of Data Science (CS5113), Final Project, Mahindra University, 2026**
 Instructor: Dr. Nidhi Goyal
 
@@ -13,12 +21,6 @@ Instructor: Dr. Nidhi Goyal
 | Ashish Reddy Vanteru | SE24UARI197 |
 
 Each member's contribution is described in Section 9 of the notebook.
-
-## Demo video
-
-<!-- VIDEO-START -->
-**Demo video:** *(link to be added)*
-<!-- VIDEO-END -->
 
 ---
 
